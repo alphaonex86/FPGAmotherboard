@@ -402,7 +402,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "gerber",
+      "plot": "gerbersimple",
       "specctra_dsn": "",
       "vrml": ""
     },
