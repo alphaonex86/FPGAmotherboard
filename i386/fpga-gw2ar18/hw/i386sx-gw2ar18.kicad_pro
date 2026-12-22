@@ -291,7 +291,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "i386sx-motherboard.kicad_pro",
+    "filename": "i386sx-gw2ar18.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -311,7 +311,7 @@
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.1016,
         "tuning_profile": "",
-        "via_diameter": 0.3,
+        "via_diameter": 0.45,
         "via_drill": 0.15,
         "wire_width": 6
       },
@@ -330,7 +330,7 @@
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.1016,
         "tuning_profile": "",
-        "via_diameter": 0.3,
+        "via_diameter": 0.45,
         "via_drill": 0.15,
         "wire_width": 6
       },
@@ -349,7 +349,7 @@
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.1016,
         "tuning_profile": "",
-        "via_diameter": 0.3,
+        "via_diameter": 0.45,
         "via_drill": 0.15,
         "wire_width": 6
       }
@@ -404,6 +404,7 @@
       "netlist": "",
       "plot": "",
       "specctra_dsn": "",
+      "step": "",
       "vrml": ""
     },
     "page_layout_descr_file": ""
