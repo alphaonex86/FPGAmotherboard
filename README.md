@@ -18,10 +18,10 @@ Status of every board, counted by KiCad's DRC at each publication:
 | `i386/fpga-gw2ar18/hw/i386sx-gw2ar18.kicad_pcb` | fully routed, 0 DRC errors |
 | `socket3/fpga-xc7a50t-csg324/hw/socket3-csg324.kicad_pcb` | **NOT FINISHED, do not fabricate**: 38 open connection(s), 0 DRC error(s) |
 | `socket3/hw/socket3-motherboard.kicad_pcb` | fully routed, 0 DRC errors |
-| `socket370/fpga-xc7a100t/routed/socket370-motherboard.kicad_pcb` | **NOT FINISHED, do not fabricate**: 76 open connection(s), 199 DRC error(s) |
+| `socket370/fpga-xc7a100t/routed/socket370-motherboard.kicad_pcb` | **NOT FINISHED, do not fabricate**: 76 open connection(s), 199 or more DRC error(s) |
 | `socket370/fpga-xc7a100t/socket370-motherboard.kicad_pcb` | **NOT FINISHED, do not fabricate**: 401 open connection(s), 0 DRC error(s) |
 | `socket7/fpga-xc7a100t/hdi1/socket7-motherboard-hdi1.kicad_pcb` | fully routed, 0 DRC errors |
-| `socket7/fpga-xc7a100t/routed/socket7-motherboard.kicad_pcb` | **NOT FINISHED, do not fabricate**: 22 open connection(s), 200 DRC error(s) |
+| `socket7/fpga-xc7a100t/routed/socket7-motherboard.kicad_pcb` | **NOT FINISHED, do not fabricate**: 22 open connection(s), 200 or more DRC error(s) |
 | `socket7/fpga-xc7a100t/socket7-motherboard.kicad_pcb` | **NOT FINISHED, do not fabricate**: 324 open connection(s), 0 DRC error(s) |
 
 Linked project: [FPGA-CPU](https://github.com/alphaonex86/FPGA-CPU) - the other
