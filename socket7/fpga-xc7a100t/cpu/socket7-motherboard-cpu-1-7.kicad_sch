@@ -1,5 +1,5 @@
 (kicad_sch (version 20231120) (generator "gen_schematic.py") (generator_version "10.0") (uuid "01875708-4bfc-5fea-8df2-c9d377b5b52e") (paper "A3")
-  (title_block (title "socket7-motherboard  -  CPU (1/7)  (XU1 (1/7))") (company "socket7") (rev "gen")
+  (title_block (title "socket7-motherboard  -  CPU (1/7)  (XU1 (1/7))") (company "") (rev "gen")
     (comment 1 "GENERATED from the board by FPGAcommon/hw/gen_schematic.py - do not hand-edit")
     (comment 2 "Local parts are WIRED to their chip; only chip-to-chip and the rails travel by label")
   )

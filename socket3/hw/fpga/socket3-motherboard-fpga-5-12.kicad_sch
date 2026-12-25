@@ -1,5 +1,5 @@
 (kicad_sch (version 20231120) (generator "gen_schematic.py") (generator_version "10.0") (uuid "ee1f20db-2910-547f-8288-cc36fc1a49cc") (paper "A3")
-  (title_block (title "socket3-motherboard  -  FPGA (5/12)  (U2 (3/9))") (company "socket3") (rev "gen")
+  (title_block (title "socket3-motherboard  -  FPGA (5/12)  (U2 (3/9))") (company "") (rev "gen")
     (comment 1 "GENERATED from the board by FPGAcommon/hw/gen_schematic.py - do not hand-edit")
     (comment 2 "Local parts are WIRED to their chip; only chip-to-chip and the rails travel by label")
   )

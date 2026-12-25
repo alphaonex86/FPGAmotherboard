@@ -1,5 +1,5 @@
 (kicad_sch (version 20231120) (generator "gen_schematic.py") (generator_version "10.0") (uuid "f0b6703f-836c-58b6-9224-ce202fe24de9") (paper "A3")
-  (title_block (title "socket3-csg324  -  CPU (5/5)  (XU1 (5/5))") (company "fpga-xc7a50t-csg324") (rev "gen")
+  (title_block (title "socket3-csg324  -  CPU (5/5)  (XU1 (5/5))") (company "") (rev "gen")
     (comment 1 "GENERATED from the board by FPGAcommon/hw/gen_schematic.py - do not hand-edit")
     (comment 2 "Local parts are WIRED to their chip; only chip-to-chip and the rails travel by label")
   )
