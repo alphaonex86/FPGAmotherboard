@@ -22,7 +22,7 @@ Status of every board, counted by KiCad's DRC at each publication:
 | `socket370/fpga-xc7a100t/socket370-motherboard.kicad_pcb` | **NOT FINISHED, do not fabricate**: 401 open connection(s), 0 DRC error(s) |
 | `socket7/fpga-xc7a100t/hdi1/socket7-motherboard-hdi1.kicad_pcb` | routed, 0 DRC errors, but **do not fabricate**: 8 DDR3 length(s) out of the limits; 20 span(s) short of copper, 7 exposed pad(s) short of vias |
 | `socket7/fpga-xc7a100t/routed/socket7-motherboard.kicad_pcb` | **NOT FINISHED, do not fabricate**: 22 open connection(s), 200 or more DRC error(s) |
-| `socket7/fpga-xc7a100t/socket7-motherboard.kicad_pcb` | routed, 0 DRC errors, but **do not fabricate**: 4 DDR3 length(s) out of the limits |
+| `socket7/fpga-xc7a100t/socket7-motherboard.kicad_pcb` | fully routed, 0 DRC errors, fab checks pass |
 
 Linked project: [FPGA-CPU](https://github.com/alphaonex86/FPGA-CPU) - the other
 way round, an x86 CPU in an FPGA that plugs into an original motherboard's CPU
