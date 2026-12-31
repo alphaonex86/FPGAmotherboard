@@ -291,7 +291,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "socket7-motherboard.kicad_pro",
+    "filename": "socket7-motherboard-hdi1.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -396,6 +396,7 @@
       "netlist": "",
       "plot": "",
       "specctra_dsn": "",
+      "step": "",
       "vrml": ""
     },
     "page_layout_descr_file": ""
